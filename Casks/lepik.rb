@@ -1,6 +1,6 @@
 cask "lepik" do
-  version "0.2.1"
-  sha256 "9fef5d32010605d5b22f3b1f377701b8dbd7f2ea2faf877b3049e0ed9fbad43a"
+  version "0.2.2"
+  sha256 "06906089a4f2f4ec8da0fb2b2f5f9c85a12683974eaeba6ac1ba79587e23f701"
 
   url "https://github.com/Wixaxis/homebrew-tap/releases/download/v#{version}/Lepik-#{version}-arm64.zip"
   name "Lepik"

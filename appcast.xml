@@ -3,19 +3,17 @@
     <channel>
         <title>Lepik</title>
         <item>
-            <title>0.2.1</title>
-            <pubDate>Wed, 02 Dec 2026 09:02:01 +0100</pubDate>
-            <sparkle:version>0.2.1</sparkle:version>
-            <sparkle:shortVersionString>0.2.1</sparkle:shortVersionString>
+            <title>0.2.2</title>
+            <pubDate>Thu, 03 Dec 2026 11:25:00 +0100</pubDate>
+            <sparkle:version>0.2.2</sparkle:version>
+            <sparkle:shortVersionString>0.2.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <description><![CDATA[<ul>
-<li>Library previews stay steady during background checks, and long revision histories are quicker to browse.</li>
-<li>Straight edges next to curved faces can reach the appropriate fillet and chamfer checks. Native modeling spends less time verifying its geometry helper and repeating fit checks.</li>
-<li>The shared local service survives interruption of the command that started it, and project copies open their source read-only.</li>
+<li>Install Lepik through Homebrew or from the direct download with a Developer ID signature and Apple notarization.</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/Wixaxis/homebrew-tap/releases/download/v0.2.1/Lepik-0.2.1-arm64.zip" length="25241776" type="application/octet-stream" sparkle:edSignature="qSa/kH5LQd2xTnHrCvz0qmMvxranD7cOnu7WR+88/C/qnTn0+hcXzWJYJZBz+EjnHEtOhZy28uXY8s8XnxaTDQ=="/>
+            <enclosure url="https://github.com/Wixaxis/homebrew-tap/releases/download/v0.2.2/Lepik-0.2.2-arm64.zip" length="25397307" type="application/octet-stream" sparkle:edSignature="RaQ/Q+818kC5ao6uuk+nDGfP6c3xc2wHWgwK2ZFhrlP0CBgYECZpDFFNAX4I8Dp/Zga6RracXAwHSgF6/1LyAw=="/>
         </item>
     </channel>
 </rss>
